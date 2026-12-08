@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1zepk1w8x3omq.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+15:I[27201,["$3"],"IconMark"]
+:HL["https://cdn.sanity.io/images/kay53yh8/production/4352b37a8c4070fb5fcad3d23a76f2e4dbe57030-1581x1581.jpg?rect=0,347,1581,889&w=1600&h=900&auto=format","image"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"pt-16","children":[["$","div",null,{"className":"relative w-full aspect-[16/7] overflow-hidden bg-bg-secondary","children":[["$","img",null,{"src":"https://cdn.sanity.io/images/kay53yh8/production/4352b37a8c4070fb5fcad3d23a76f2e4dbe57030-1581x1581.jpg?rect=0,347,1581,889&w=1600&h=900&auto=format","alt":"Lu-Fuki - Bad Body Odour EP","className":"w-full h-full object-cover"}],["$","div",null,{"className":"absolute inset-0 bg-gradient-to-t from-bg via-transparent to-transparent"}]]}],["$","div",null,{"className":"mx-auto px-6 md:px-10 max-w-4xl ","children":["$","div",null,{"className":"py-16","children":[["$","div",null,{"className":"mb-12","children":[["$","$Lc",null,{"href":"/work","className":"inline-flex items-center gap-2 text-xs font-medium tracking-widest uppercase transition-all duration-300 cursor-pointer text-muted hover:text-text underline-offset-4 hover:underline mb-8 inline-flex","children":"← Back to Work"}],["$","div",null,{"className":"flex items-start justify-between gap-6 flex-wrap","children":[["$","div",null,{"children":[["$","h1",null,{"className":"font-display text-5xl md:text-7xl font-bold text-text uppercase leading-none","children":"Lu-Fuki - Bad Body Odour EP"}],["$","p",null,{"className":"text-orange text-sm tracking-widest mt-3","children":2011}]]}],["$","div",null,{"className":"flex flex-wrap gap-3","children":[["$","a","0",{"href":"https://lu-fuki.bandcamp.com/album/bad-body-odour","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-xs font-medium tracking-widest uppercase transition-all duration-300 cursor-pointer px-7 py-3 border border-orange text-orange hover:bg-orange hover:text-white ","children":"Listen"}]]}]]}]]}],["$","div",null,{"className":"prose-artist max-w-2xl mb-16","children":[["$","p","92d90c3d3da3",{"children":["Fly Away, Goodbye, Moonbeam, Sweet Mary (2011)"]}],["$","p","39953b764d16",{"children":["Bass, backing vocals, co-production"]}]]}],false]}]}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"lu-fuki-bad-body-odour-ep","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"work","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Vee Lourenco"}],["$","meta","1",{"name":"description","content":"Artist • Musician • Creator"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.2atgyflgbe4f3.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L15","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"P0y-i1ms_n5xWoBpwD8M4"}
+f:null
+17:true
+8:300
+8:C
+a:"$undefined"
+6:"$undefined"
+16:"$undefined"
+10:"$undefined"
