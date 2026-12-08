@@ -95,7 +95,7 @@ export const UPCOMING_EVENTS_QUERY = `
   }
 `
 
-// All events for the events page (upcoming first, then past)
+// All events for the events page, oldest first (the page reverses past events)
 export const ALL_EVENTS_QUERY = `
   *[_type == "event"] | order(date asc) {
     _id,
