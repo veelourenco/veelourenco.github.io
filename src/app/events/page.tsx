@@ -11,7 +11,8 @@ export default async function EventsPage() {
 
   const now = new Date()
   const upcoming = events?.filter((e) => new Date(e.date) >= now) ?? []
-  const past = events?.filter((e) => new Date(e.date) < now) ?? []
+  // Query returns oldest first; show past events most recent first
+  const past = events?.filter((e) => new Date(e.date) < now).reverse() ?? []
 
   return (
     <main className="pt-16">
